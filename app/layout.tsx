@@ -6,7 +6,7 @@ const description =
   "Dulcería Toddie: alfajores, medialunas, scones y propuestas dulces para pedidos, regalos, ferias y eventos en Dolores y la zona.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://dulceriatoddie.com.ar"),
+  metadataBase: new URL("https://toddie.com.ar"),
   title,
   description,
   applicationName: "Dulcería Toddie",

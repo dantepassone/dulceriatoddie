@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://dulceriatoddie.com.ar/sitemap.xml",
+    sitemap: "https://toddie.com.ar/sitemap.xml",
   };
 }

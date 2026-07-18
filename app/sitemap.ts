@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: "https://dulceriatoddie.com.ar",
+      url: "https://toddie.com.ar",
       lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 1,
