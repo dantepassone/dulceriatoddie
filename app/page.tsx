@@ -41,6 +41,7 @@ const eventUses = [
   "Eventos institucionales",
   "Eventos empresariales",
   "Versiones veganas a elección",
+  "Opciones saladas a pedido",
 ];
 
 const structuredData = {
@@ -298,6 +299,17 @@ export default function Home() {
                   <p>
                     Para incluir a todos tus invitados — o para elegir algo rico
                     para vos.
+                  </p>
+                </div>
+              </div>
+              <div className="vegan-note savory-note">
+                <span aria-hidden="true">S</span>
+                <div>
+                  <p>También hacemos</p>
+                  <h4>Opciones saladas</h4>
+                  <p>
+                    Preparadas a pedido para sumar algo distinto a tu mesa o
+                    evento. Consultanos por las opciones disponibles.
                   </p>
                 </div>
               </div>

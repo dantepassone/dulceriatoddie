@@ -743,6 +743,21 @@ blockquote {
   font-weight: 400;
 }
 
+.savory-note {
+  margin-top: 1rem;
+  border-color: rgba(200, 109, 73, 0.48);
+  background: rgba(200, 109, 73, 0.1);
+}
+
+.savory-note > span {
+  border-color: var(--terracotta);
+  color: var(--terracotta);
+}
+
+.savory-note div > p:first-child {
+  color: var(--terracotta);
+}
+
 .product-help {
   margin: 3.2rem 0 1.5rem;
   color: #d8c1ae;

@@ -36,6 +36,7 @@ test("server-renders the finished Toddie landing page", async () => {
   assert.match(html, /alexiamendoza460@gmail\.com/);
   assert.match(html, /application\/ld\+json/);
   assert.match(html, /Versiones veganas/);
+  assert.match(html, /Opciones saladas/);
   assert.match(html, /muchas variedades más/);
   assert.doesNotMatch(
     html,
