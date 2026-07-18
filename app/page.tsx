@@ -154,7 +154,7 @@ export default function Home() {
       <main id="contenido">
         <section className="hero" id="inicio">
           <div className="hero-copy reveal">
-            <p className="eyebrow"><span /> Hecho a mano en Dolores</p>
+            <p className="eyebrow"><span /> 100% artesanal</p>
             <h1>
               Ese momento <em>dulce</em> que transforma cualquier día en algo
               especial.
