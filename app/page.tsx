@@ -12,10 +12,6 @@ const navigation = [
 ];
 
 const alfajores = [
-  "Alfajor brownie",
-  "Alfacookies",
-  "El Nazareno",
-  "Empolvados",
   "Coco",
   "Naranja",
   "Marplatenses",
@@ -24,6 +20,7 @@ const alfajores = [
   "Maicena",
   "Patagónicos",
   "Oreo",
+  "Y muchas variedades más — consultanos",
 ];
 
 const otherTreats = [
@@ -32,7 +29,7 @@ const otherTreats = [
   "Torta matera",
   "Brownies",
   "Blondies",
-  "Y mucho más",
+  "Y muchas cosas ricas más — consultanos",
 ];
 
 const eventUses = [
@@ -43,6 +40,7 @@ const eventUses = [
   "Reuniones y celebraciones",
   "Eventos institucionales",
   "Eventos empresariales",
+  "Versiones veganas a elección",
 ];
 
 const structuredData = {
@@ -257,13 +255,20 @@ export default function Home() {
           <div className="product-groups">
             <article className="product-group product-group-main">
               <div className="product-group-title">
-                <span>12 variedades</span>
+                <span>Nuestros clásicos</span>
                 <h3>Alfajores</h3>
               </div>
               <ul className="flavor-list">
                 {alfajores.map((flavor, index) => (
-                  <li key={flavor}>
-                    <span>{String(index + 1).padStart(2, "0")}</span>
+                  <li
+                    className={flavor.startsWith("Y muchas") ? "list-more" : undefined}
+                    key={flavor}
+                  >
+                    <span>
+                      {flavor.startsWith("Y muchas")
+                        ? "+"
+                        : String(index + 1).padStart(2, "0")}
+                    </span>
                     {flavor}
                   </li>
                 ))}
@@ -277,12 +282,28 @@ export default function Home() {
               </div>
               <ul className="treat-list">
                 {otherTreats.map((treat) => (
-                  <li key={treat}>{treat}</li>
+                  <li
+                    className={treat.startsWith("Y muchas") ? "treat-more" : undefined}
+                    key={treat}
+                  >
+                    {treat}
+                  </li>
                 ))}
               </ul>
+              <div className="vegan-note">
+                <span aria-hidden="true">V</span>
+                <div>
+                  <p>También a elección</p>
+                  <h4>Versiones veganas</h4>
+                  <p>
+                    Para incluir a todos tus invitados — o para elegir algo rico
+                    para vos.
+                  </p>
+                </div>
+              </div>
               <p className="product-help">
-                ¿No sabés cuál elegir? Escribinos y te ayudamos a preparar una
-                selección irresistible.
+                La lista sigue: consultanos por más variedades. Si no sabés cuál
+                elegir, te ayudamos a preparar una selección irresistible.
               </p>
               <a
                 className="button button-cream"

@@ -35,6 +35,12 @@ test("server-renders the finished Toddie landing page", async () => {
   assert.match(html, /dulceria\.toddie/);
   assert.match(html, /alexiamendoza460@gmail\.com/);
   assert.match(html, /application\/ld\+json/);
+  assert.match(html, /Versiones veganas/);
+  assert.match(html, /muchas variedades más/);
+  assert.doesNotMatch(
+    html,
+    /Alfajor brownie|Alfacookies|El Nazareno|Empolvados/,
+  );
   assert.doesNotMatch(html, /codex-preview|SkeletonPreview|Lorem ipsum/);
 });
 

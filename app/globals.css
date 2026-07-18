@@ -660,6 +660,20 @@ blockquote {
   font-weight: 900;
 }
 
+.flavor-list li.list-more {
+  grid-column: 1 / -1;
+  margin-top: 0.8rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid rgba(240, 178, 135, 0.55);
+  color: var(--peach);
+  font-size: clamp(1rem, 1.5vw, 1.3rem);
+  font-style: italic;
+}
+
+.flavor-list li.list-more span {
+  font-size: 1rem;
+}
+
 .treat-list {
   display: flex;
   flex-wrap: wrap;
@@ -672,6 +686,61 @@ blockquote {
   border-radius: 999px;
   font-family: var(--serif);
   font-size: 0.97rem;
+}
+
+.treat-list li.treat-more {
+  border-color: var(--peach);
+  background: var(--peach);
+  color: var(--cocoa);
+  font-style: italic;
+}
+
+.vegan-note {
+  margin-top: 2.3rem;
+  padding: 1.25rem;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+  border: 1px solid rgba(240, 178, 135, 0.38);
+  background: rgba(240, 178, 135, 0.08);
+}
+
+.vegan-note > span {
+  width: 2.65rem;
+  height: 2.65rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--peach);
+  border-radius: 50%;
+  color: var(--peach);
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-style: italic;
+}
+
+.vegan-note p {
+  margin: 0;
+  color: #d8c1ae;
+  font-family: var(--serif);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.vegan-note div > p:first-child {
+  color: var(--peach);
+  font-family: var(--sans);
+  font-size: 0.58rem;
+  font-style: normal;
+  font-weight: 900;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.vegan-note h4 {
+  margin: 0.15rem 0 0.4rem;
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  font-weight: 400;
 }
 
 .product-help {
