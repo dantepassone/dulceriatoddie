@@ -109,11 +109,12 @@ export default function Home() {
 
       <header className="site-header">
         <a className="brand" href="#inicio" aria-label="Dulcería Toddie, inicio">
-          <img src="/images/logo.png" alt="" width="48" height="48" />
-          <span>
-            <strong>Dulcería</strong>
-            Toddie
-          </span>
+          <img
+            src="/images/logo.png"
+            alt="Logo de Dulcería Toddie"
+            width="56"
+            height="56"
+          />
         </a>
 
         <button

@@ -121,31 +121,18 @@ blockquote {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.8rem;
-  line-height: 1;
 }
 
 .brand img {
-  width: 3rem;
-  height: 3rem;
+  width: 3.5rem;
+  height: 3.5rem;
   border-radius: 50%;
   object-fit: cover;
+  transition: transform 180ms ease;
 }
 
-.brand span {
-  font-family: var(--serif);
-  font-size: 1.38rem;
-}
-
-.brand strong {
-  display: block;
-  margin-bottom: 0.16rem;
-  color: var(--terracotta);
-  font-family: var(--sans);
-  font-size: 0.55rem;
-  font-weight: 800;
-  letter-spacing: 0.19em;
-  text-transform: uppercase;
+.brand:hover img {
+  transform: rotate(-3deg) scale(1.03);
 }
 
 .main-nav {
