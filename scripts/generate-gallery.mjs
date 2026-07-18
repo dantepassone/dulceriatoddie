@@ -12,7 +12,11 @@ function imageAlt(filename) {
     .replace(/\s+/g, " ")
     .trim();
 
-  return readableName
+  const isAutomaticName =
+    /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(readableName) ||
+    /^(?:img|dsc|photo|image)[\s-]*\d+$/i.test(readableName);
+
+  return readableName && !isAutomaticName
     ? `${readableName.charAt(0).toUpperCase()}${readableName.slice(1)} — Dulcería Toddie`
     : "Producto artesanal de Dulcería Toddie";
 }
