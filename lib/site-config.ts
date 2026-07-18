@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Dulcería Toddie",
-  domain: "https://toddie.com.ar",
+  domain: "https://dulceriatoddie.com.ar",
   email: "alexiamendoza460@gmail.com",
   instagramHandle: "@dulceria.toddie",
   instagramUrl: "https://www.instagram.com/dulceria.toddie/",

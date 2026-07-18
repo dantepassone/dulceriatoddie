@@ -85,6 +85,6 @@ como variables de entorno del servicio de publicación y nunca en el repositorio
 ## Publicación y dominio
 
 La compilación genera el sitio dentro de `dist/`. El proyecto está preparado
-para Sites y para el dominio personalizado `toddie.com.ar`. Cada
+para Sites y para el dominio personalizado `dulceriatoddie.com.ar`. Cada
 vez que se agreguen o eliminen fotos, hay que volver a compilar y publicar para
 que el cambio aparezca online.
